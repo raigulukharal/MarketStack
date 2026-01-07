@@ -1,0 +1,92 @@
+
+      <!DOCTYPE html>
+      <html>
+      <head>
+        <style>
+          body { font-family: Arial, sans-serif; line-height: 1.6; color: #333; }
+          .container { max-width: 600px; margin: 0 auto; padding: 20px; }
+          .header { background: linear-gradient(135deg, #10b981 0%, #059669 100%); color: white; padding: 30px; text-align: center; border-radius: 10px 10px 0 0; }
+          .content { background: #f9f9f9; padding: 30px; }
+          .receipt { background: white; border: 1px solid #e0e0e0; border-radius: 8px; padding: 20px; margin: 20px 0; }
+          .receipt-row { display: flex; justify-content: space-between; padding: 10px 0; border-bottom: 1px solid #eee; }
+          .success-badge { display: inline-block; padding: 8px 16px; background: #10b981; color: white; border-radius: 20px; font-weight: bold; }
+          .button { background: #10b981; color: white; padding: 12px 30px; text-decoration: none; border-radius: 5px; display: inline-block; margin: 20px 0; }
+          .footer { text-align: center; padding: 20px; color: #666; font-size: 12px; }
+        </style>
+      </head>
+      <body>
+        <div class="container">
+          <div class="header">
+            <h1>✅ Payment Successful!</h1>
+            <p>Order #ORD-20260104-8232</p>
+          </div>
+          
+          <div class="content">
+            <h2>Hello Drivlet,</h2>
+            
+            <div style="text-align: center; margin: 20px 0;">
+              <div class="success-badge">
+                PAYMENT CONFIRMED
+              </div>
+              <h3 style="color: #059669;">Thank you for your payment!</h3>
+            </div>
+            
+            <div class="receipt">
+              <h4 style="margin-top: 0;">Payment Receipt</h4>
+              
+              <div class="receipt-row">
+                <div><strong>Order Number</strong></div>
+                <div>ORD-20260104-8232</div>
+              </div>
+              
+              <div class="receipt-row">
+                <div><strong>Payment Date</strong></div>
+                <div>04/01/2026</div>
+              </div>
+              
+              <div class="receipt-row">
+                <div><strong>Payment Method</strong></div>
+                <div>STRIPE</div>
+              </div>
+              
+              <div class="receipt-row">
+                <div><strong>Transaction ID</strong></div>
+                <div><small>N/A</small></div>
+              </div>
+              
+              <div class="receipt-row">
+                <div><strong>Amount Paid</strong></div>
+                <div style="font-size: 1.2em; font-weight: bold; color: #059669;">
+                  $41300.00
+                </div>
+              </div>
+              
+              <div style="margin-top: 20px; padding-top: 20px; border-top: 2px solid #10b981;">
+                <div class="receipt-row">
+                  <div><strong>Payment Status</strong></div>
+                  <div style="color: #10b981; font-weight: bold;">COMPLETED</div>
+                </div>
+              </div>
+            </div>
+            
+            <p style="text-align: center;">
+              Your order is now being processed. You'll receive another email with order details and tracking information.
+            </p>
+            
+            <div style="text-align: center;">
+              <a href="http://localhost:3000/orders/695ab75c3b603e6b3f3d3852" class="button">View Order Details</a>
+            </div>
+            
+            <p style="text-align: center; color: #666; font-size: 14px;">
+              This email serves as your payment receipt. Please keep it for your records.
+            </p>
+          </div>
+          
+          <div class="footer">
+            <p>© 2026 MarketStack. All rights reserved.</p>
+            <p>This is an automated payment confirmation. Please do not reply.</p>
+          </div>
+        </div>
+      </body>
+      </html>
+    

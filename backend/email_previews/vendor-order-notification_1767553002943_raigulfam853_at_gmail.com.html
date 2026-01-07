@@ -1,0 +1,103 @@
+
+        <!DOCTYPE html>
+        <html>
+        <head>
+          <style>
+            body { font-family: Arial, sans-serif; line-height: 1.6; color: #333; }
+            .container { max-width: 600px; margin: 0 auto; padding: 20px; }
+            .header { background: linear-gradient(135deg, #10b981 0%, #059669 100%); color: white; padding: 30px; text-align: center; border-radius: 10px 10px 0 0; }
+            .content { background: #f9f9f9; padding: 30px; }
+            .button { background: #10b981; color: white; padding: 12px 30px; text-decoration: none; border-radius: 5px; display: inline-block; margin: 20px 0; }
+            .footer { text-align: center; padding: 20px; color: #666; font-size: 12px; }
+            .alert { background: #fef3c7; border-left: 4px solid #f59e0b; padding: 15px; margin: 20px 0; }
+            .item-list { margin: 20px 0; }
+            .item { padding: 10px; border-bottom: 1px solid #eee; }
+          </style>
+        </head>
+        <body>
+          <div class="container">
+            <div class="header">
+              <h1>📦 New Order Received!</h1>
+              <p>Order #ORD-20260104-2541</p>
+            </div>
+            
+            <div class="content">
+              <h2>Hello Rai Gulfam,</h2>
+              <p>You have received a new order on MarketStack.</p>
+              
+              <div class="alert">
+                <p><strong>🕒 Action Required:</strong> Please process this order within 24 hours.</p>
+              </div>
+              
+              <h3>Customer Information</h3>
+              <p>
+                <strong>Name:</strong> Drivlet<br>
+                <strong>Order Date:</strong> 04/01/2026<br>
+                <strong>Shipping Address:</strong><br>
+                Drivlet<br>
+                Madina Town Street # 9<br>
+                Nankana Sahib, Punjab 39100
+              </p>
+              
+              <h3>Your Items in this Order</h3>
+              <div class="item-list">
+                
+                  <div class="item">
+                    <strong>Zinger Burger</strong><br>
+                    <small>SKU/ID: {
+  _id: new ObjectId('695a57b5ce21fab25d82b7c1'),
+  name: 'Zinger Burger',
+  description: 'zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz',
+  images: [
+    {
+      url: 'https://res.cloudinary.com/decx1nfmk/image/upload/v1767528372/marketstack/products/yg9ycqvfgdnusyq8evww.jpg',
+      publicId: 'marketstack/products/yg9ycqvfgdnusyq8evww',
+      isPrimary: true,
+      altText: 'Zinger Burger',
+      sortOrder: 0,
+      _id: new ObjectId('695a57b5ce21fab25d82b7c2'),
+      id: '695a57b5ce21fab25d82b7c2'
+    }
+  ],
+  stockStatus: 'in-stock',
+  discountPercentage: 0,
+  id: '695a57b5ce21fab25d82b7c1'
+}</small><br>
+                    <strong>Quantity:</strong> 1<br>
+                    <strong>Price:</strong> $250.00 each<br>
+                    <strong>Item Total:</strong> $250.00
+                  </div>
+                
+              </div>
+              
+              <div style="background: white; padding: 15px; border-radius: 8px; margin: 20px 0;">
+                <h4 style="margin-top: 0;">Order Summary</h4>
+                <p><strong>Total Items:</strong> 1</p>
+                <p><strong>Total Quantity:</strong> 1</p>
+                <p><strong>Your Revenue:</strong> <strong style="color: #10b981; font-size: 1.2em;">$250.00</strong></p>
+              </div>
+              
+              <div style="text-align: center;">
+                <a href="http://localhost:3000/vendor/orders/695ab7e33b603e6b3f3d38e5" class="button">View & Process Order</a>
+                <p style="margin-top: 10px; font-size: 14px; color: #666;">
+                  <small>You can update order status, add tracking information, and communicate with the customer.</small>
+                </p>
+              </div>
+              
+              <p style="margin-top: 30px; padding-top: 20px; border-top: 1px solid #ddd; font-size: 14px;">
+                <strong>Important Notes:</strong><br>
+                • Prepare items for shipping within 24 hours<br>
+                • Update order status when shipped<br>
+                • Add tracking information if available<br>
+                • Contact customer if there are any issues
+              </p>
+            </div>
+            
+            <div class="footer">
+              <p>© 2026 MarketStack. All rights reserved.</p>
+              <p>This is an automated notification. Please do not reply.</p>
+            </div>
+          </div>
+        </body>
+        </html>
+      

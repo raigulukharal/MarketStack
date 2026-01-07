@@ -1,0 +1,92 @@
+
+      <!DOCTYPE html>
+      <html>
+      <head>
+        <style>
+          body { font-family: Arial, sans-serif; line-height: 1.6; color: #333; }
+          .container { max-width: 600px; margin: 0 auto; padding: 20px; }
+          .header { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 30px; text-align: center; border-radius: 10px 10px 0 0; }
+          .content { background: #f9f9f9; padding: 30px; }
+          .order-details { background: white; border: 1px solid #e0e0e0; border-radius: 8px; padding: 20px; margin: 20px 0; }
+          .order-item { display: flex; justify-content: space-between; padding: 10px 0; border-bottom: 1px solid #eee; }
+          .button { background: #667eea; color: white; padding: 12px 30px; text-decoration: none; border-radius: 5px; display: inline-block; margin: 10px; }
+          .footer { text-align: center; padding: 20px; color: #666; font-size: 12px; }
+          .status-badge { display: inline-block; padding: 4px 12px; background: #dbeafe; color: #1e40af; border-radius: 20px; font-size: 14px; margin-left: 10px; }
+        </style>
+      </head>
+      <body>
+        <div class="container">
+          <div class="header">
+            <h1>🎉 Order Confirmed!</h1>
+            <p>Thank you for your purchase</p>
+            <p><strong>Order #: ORD-20260104-2541</strong></p>
+          </div>
+          
+          <div class="content">
+            <h2>Hello Drivlet,</h2>
+            <p>Your order has been confirmed and is being processed.</p>
+            <p><strong>Status:</strong> <span class="status-badge">pending</span></p>
+            
+            <div class="order-details">
+              <h3 style="margin-top: 0;">Order Summary</h3>
+              
+                <div class="order-item">
+                  <div style="flex: 1;">
+                    <strong>Zinger Burger</strong><br>
+                    <small>Qty: 1 × ₹250.00</small>
+                  </div>
+                  <div style="font-weight: bold;">₹250.00</div>
+                </div>
+              
+              
+              <div style="margin-top: 20px; padding-top: 20px; border-top: 2px solid #667eea;">
+                <div class="order-item">
+                  <div>Subtotal</div>
+                  <div>₹250.00</div>
+                </div>
+                <div class="order-item">
+                  <div>Shipping</div>
+                  <div>₹99.00</div>
+                </div>
+                <div class="order-item">
+                  <div>Tax (GST 18%)</div>
+                  <div>₹45.00</div>
+                </div>
+                <div class="order-item" style="font-weight: bold; font-size: 1.2em; border-top: 2px solid #667eea; padding-top: 15px; margin-top: 15px;">
+                  <div>Total Amount</div>
+                  <div>₹394.00</div>
+                </div>
+              </div>
+            </div>
+            
+            <div style="margin: 25px 0; padding: 20px; background: #f0f9ff; border-radius: 8px;">
+              <h4 style="margin-top: 0;">Shipping Address</h4>
+              <p style="margin: 5px 0;">
+                <strong>Drivlet</strong><br>
+                Madina Town Street # 9<br>
+                Quba Chowk<br>
+                Nankana Sahib, Punjab 39100<br>
+                Pakistan<br>
+                📞 03021199258
+              </p>
+            </div>
+            
+            <div style="text-align: center; margin: 30px 0;">
+              <a href="http://localhost:3000/orders/695ab7e33b603e6b3f3d38e5" class="button">View Order Details</a>
+              
+            </div>
+            
+            <p style="text-align: center; color: #666; font-size: 14px;">
+              You can track your order status from your account dashboard.<br>
+              Estimated delivery: 3-5 business days
+            </p>
+          </div>
+          
+          <div class="footer">
+            <p>© 2026 MarketStack. All rights reserved.</p>
+            <p>This is an automated email. Please do not reply.</p>
+          </div>
+        </div>
+      </body>
+      </html>
+    
